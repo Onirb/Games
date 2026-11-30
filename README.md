@@ -11,6 +11,12 @@ for deterministic tests and expose one consistent command-line interface.
 > the first functional release; new games and interface improvements will be
 > added incrementally.
 
+## Animated Blackjack walkthrough
+
+![Animated Blackjack walkthrough](docs/assets/games-blackjack-demo.gif)
+
+This illustrated round was executed with the project's Blackjack rules using Random(13). It follows the player from the mini-console game selection through dealing, drawing a card and the final outcome.
+
 ## Games
 
 ### Blackjack
